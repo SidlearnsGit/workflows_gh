@@ -4,6 +4,12 @@ on:
       types: 
         - opened
     workflow_dispatch:
+    push:
+      branches:
+          - 'm*'
+          - dev
+      path:
+        - '.github/workflows/* '
 jobs:
   deploy:
     runs-on: ubuntu-latest
